@@ -1,0 +1,15 @@
+{
+  "name": "priority-queue-assignment",
+  "version": "1.0.0",
+  "main": "db.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "pg": "^8.23.0"
+  }
+}
